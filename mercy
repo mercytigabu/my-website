@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mercy Tigabu | Lifestyle Blog</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #ffffff;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      padding: 60px 20px;
+      text-align: center;
+      background: #f7f7f7;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      max-width: 600px;
+      margin: 15px auto 0;
+      font-size: 1.1rem;
+      color: #555;
+    }
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      border: 1px solid #eee;
+      border-radius: 12px;
+      padding: 25px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    }
+    .card h3 {
+      margin-top: 0;
+    }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      background: #f7f7f7;
+      font-size: 0.9rem;
+      color: #666;
+    }
+    a {
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mercy Tigabu</h1>
+    <p>Sharing fashion inspiration, simple business tips, and easy cooking ideas to motivate your everyday life ✨</p>
+  </header>
+
+  <section>
+    <div class="grid">
+      <div class="card">
+        <h3>👗 Fashion</h3>
+        <p>Modern outfit ideas, simple style tips, and inspiration to help you look confident every day.</p>
+      </div>
+      <div class="card">
+        <h3>💼 Business Tips</h3>
+        <p>Easy business and mindset tips to help you grow, start small, and stay motivated.</p>
+      </div>
+      <div class="card">
+        <h3>🍳 Cooking</h3>
+        <p>Simple, tasty home cooking ideas anyone can try—made with love and joy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Latest Ideas</h2>
+    <p>This space is for your blog posts. You can add short articles, tips, or featured Pinterest content here.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Mercy Tigabu • Inspired living, one idea at a time ✨</p>
+  </footer>
+
+</body>
+</html>
